@@ -1,0 +1,47 @@
+.todolist {
+    width: 400px;
+    background-color: #f05d6f;
+    color: white;
+    padding: 20px;
+    height: 620px;
+    margin-left: 50px;
+}
+
+.container {
+    p {
+        margin-top: -20px;
+    }
+}
+
+.list-two {
+    padding: 10px;
+}
+
+.lits {
+    display: flex;
+    justify-content: space-between;
+}
+
+.toggle {
+    display: flex;
+    justify-content: end;
+
+    i {
+        font-size: 28px;
+        padding: 15px;
+    }
+}
+
+.input-text {
+    width: 80%;
+    height: 40px;
+    border-radius: 5px;
+    border: none;
+    padding-left: 10px;
+}
+
+.btn {
+    display: flex;
+    margin-top: 20px;
+    gap: 19px;
+}
